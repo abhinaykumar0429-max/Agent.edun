@@ -8,5 +8,5 @@
 
 ### The Build -- How you created it, what tools or technologies you used.
 
-### If I had more time, this is what I'd do
+### If I had more time, this is what I'd do.
 
